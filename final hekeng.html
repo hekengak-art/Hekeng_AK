@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hekeng_AK</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: linear-gradient(#6EE7B7, #4169E1);
+      color: white;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 300px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+    .profile img {
+      width: 120px;
+      border-radius: 50%;
+      border: 4px solid white;
+    }
+    h1 { margin: 12px 0 5px; font-size: 24px; }
+    p { margin: 0 0 20px; font-size: 14px; }
+
+    /* baris link */
+    .link-row {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: white;
+      color: #333;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 10px;
+      font-weight: bold;
+    }
+    .link-row a {
+      color: #333;
+      text-decoration: none;
+      flex-grow: 1;
+      text-align: center;
+      font-size: 18px;
+    }
+    .link-row:hover {
+      background: #E2725B;
+    }
+
+    /* tombol titik tiga */
+    .menu-btn {
+      background: none;
+      border: none;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    /* popup menu */
+    .menu {
+      display: none;
+      position: absolute;
+      right: 10px;
+      top: 50px;
+      background: white;
+      color: #ADFF2F;
+      border-radius: 10px;
+      box-shadow: 0px 4px 6px rgba(0,0,0,0.2);
+      overflow: hidden;
+      z-index: 100;
+    }
+    .menu a {
+      display: block;
+      padding: 10px 15px;
+      text-decoration: none;
+      color: #ADFF2F;
+      font-size: 14px;
+      text-align: center;
+    }
+    .menu a:hover {
+      background: #f3f3f3;
+    }
+
+    /* Responsive Mobile */
+    @media (max-width: 480px) {
+      .link-row a { font-size: 16px; }
+      h1 { font-size: 20px; }
+      p { font-size: 12px; }
+    }
+
+    /* Responsive Tablet */
+    @media (min-width: 481px) and (max-width: 768px) {
+      .link-row a { font-size: 18px; }
+      h1 { font-size: 24px; }
+      p { font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="profile">
+      <!-- logo ada di folder img/logo.png -->
+      <img src="Logo.PNG" alt="Profile Logo">
+      <h1>Hekeng_AK</h1>
+      <p>Rasa Otentik, Siap Jadi Favoritmu</p>
+    </div>
+
+    <!-- Instagram -->
+    <div class="link-row">
+      <a href="https://www.instagram.com/hekeng_ak/" target="_blank">Instagram</a>
+      <button class="menu-btn" onclick="toggleMenu('menu-instagram')">⋮</button>
+      <div class="menu" id="menu-instagram">
+        <a href="https://wa.me/?text=Follow%20Instagram%20ini:%20https://www.instagram.com/hekeng_ak/" target="_blank">Share ke WhatsApp</a>
+        <a href="https://twitter.com/intent/tweet?url=https://www.instagram.com/hekeng_ak/&text=Follow%20akun%20ini!" target="_blank">Share ke Twitter</a>
+	<a href="https://www.facebook.com/sharer/sharer.php?u=https://www.instagram.com/hekeng_ak/&text=Follow%20akun%20ini!" target="_blank">Share ke Facebook</a>
+        <a href="#" onclick="copyLink('https://www.instagram.com/hekeng_ak/'); return false;">Copy Link</a>
+      </div>
+    </div>
+
+    <!-- TikTok -->
+    <div class="link-row">
+      <a href="https://www.tiktok.com/@hekeng_ak?is_from_webapp=1&sender_device=pc/" target="_blank">TikTok</a>
+      <button class="menu-btn" onclick="toggleMenu('menu-tiktok')">⋮</button>
+      <div class="menu" id="menu-tiktok">
+        <a href="https://wa.me/?text=https://www.tiktok.com/@hekeng_ak?is_from_webapp=1&sender_device=pc/" target="_blank">Share to WhatsApp</a>
+        <a href="https://twitter.com/intent/tweet?url=https://www.tiktok.com/@hekeng_ak?is_from_webapp=1&sender_device=pc/" target="_blank">Share ke Twitter</a>
+	<a href="https://www.facebook.com/sharer/sharer.php?u=https://www.tiktok.com/@hekeng_ak?is_from_webapp=1&sender_device=pc/"_blank">Share ke Facebook</a>
+        <a href="#" onclick="copyLink('https://www.tiktok.com/@hekeng_ak?is_from_webapp=1&sender_device=pc/'); return false;">Copy Link</a>
+      </div>
+    </div>
+
+    <!-- Whatsapp -->
+    <div class="link-row">
+      <a href="https://api.whatsapp.com/send/?phone=6281288800322&text&type=phone_number&app_absent=0&wame_ctl=1/" target="_blank">Whatsapp</a>
+      <button class="menu-btn" onclick="toggleMenu('menu-youtube')">⋮</button>
+      <div class="menu" id="menu-youtube">
+        <a href="https://twitter.com/intent/tweet?url=https://api.whatsapp.com/send/?phone=6281288800322&text&type=phone_number&app_absent=0&wame_ctl=1/" target="_blank">Share ke Twitter</a>
+	<a href="https://www.facebook.com/sharer/sharer.php?u=https://api.whatsapp.com/send/?phone=6281288800322&text&type=phone_number&app_absent=0&wame_ctl=1/" target="_blank">Share ke Facebook</a>
+        <a href="#" onclick="copyLink('https://api.whatsapp.com/send/?phone=6281288800322&text&type=phone_number&app_absent=0&wame_ctl=1/'); return false;">Copy Link</a>
+      </div>
+    </div>
+
+    </div>
+
+  <script>
+    // buka/tutup menu
+    function toggleMenu(id) {
+      const menu = document.getElementById(id);
+      const allMenus = document.querySelectorAll('.menu');
+      allMenus.forEach(m => {
+        if (m !== menu) m.style.display = "none";
+      });
+      menu.style.display = (menu.style.display === "block") ? "none" : "block";
+    }
+
+    // copy link ke clipboard
+    function copyLink(url) {
+      navigator.clipboard.writeText(url).then(() => {
+        alert("Link berhasil disalin: " + url);
+      });
+    }
+
+    // klik di luar menu → close
+    document.addEventListener("click", function(event) {
+      if (!event.target.closest(".link-row")) {
+        document.querySelectorAll(".menu").forEach(m => m.style.display = "none");
+      }
+    });
+  </script>
+</body>
+</html>
